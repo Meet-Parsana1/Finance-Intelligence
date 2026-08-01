@@ -7,7 +7,7 @@ function getFrontendBasePath() {
       const isLocalHost = ['localhost', '127.0.0.1'].includes(hostname);
 
       if (!isLocalHost) {
-            return '/Frontend';
+            return 'https://meet-parsana1.github.io/Finance-Intelligence-Frontend';
       }
 
       if (port === '5500') {
@@ -16,6 +16,7 @@ function getFrontendBasePath() {
 
       return `${protocol}//${hostname}:5500`;
 }
+
 
 const frontendBasePath = getFrontendBasePath();
 
