@@ -1,0 +1,88 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="activeGlow" x1="599" y1="84" x2="651" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3F82F6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#3F82F6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" rx="4" fill="#080808"/>
+  <rect x="0.5" y="0.5" width="1599" height="96" fill="#121212" stroke="#292929"/>
+  <text x="30" y="55" fill="#D5DAE4" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">Finance Intelligence</text>
+  <rect x="572" y="34" width="470" height="52" rx="26" fill="#121212" stroke="#333333"/>
+  <rect x="597" y="43" width="95" height="34" rx="17" fill="#1A2A40"/>
+  <rect x="597" y="43" width="95" height="34" rx="17" fill="url(#activeGlow)"/>
+  <text x="625" y="68" fill="#F5F9FF" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Dashboard</text>
+  <text x="727" y="68" fill="#D1D1D1" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">Expenses</text>
+  <text x="839" y="68" fill="#D1D1D1" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">Income</text>
+  <text x="934" y="68" fill="#D1D1D1" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">Logout</text>
+  <rect x="1508" y="23" width="53" height="53" rx="14" fill="#151515" stroke="#3D3D3D"/>
+  <circle cx="1534.5" cy="49.5" r="8" stroke="#C6C8CE" stroke-width="2"/>
+  <path d="M1534.5 34V38" stroke="#C6C8CE" stroke-width="2" stroke-linecap="round"/>
+  <path d="M1534.5 61V65" stroke="#C6C8CE" stroke-width="2" stroke-linecap="round"/>
+  <path d="M1520 49.5H1524" stroke="#C6C8CE" stroke-width="2" stroke-linecap="round"/>
+  <path d="M1545 49.5H1549" stroke="#C6C8CE" stroke-width="2" stroke-linecap="round"/>
+  <path d="M1524.5 39.5L1527.5 42.5" stroke="#C6C8CE" stroke-width="2" stroke-linecap="round"/>
+  <path d="M1541.5 56.5L1544.5 59.5" stroke="#C6C8CE" stroke-width="2" stroke-linecap="round"/>
+  <path d="M1524.5 59.5L1527.5 56.5" stroke="#C6C8CE" stroke-width="2" stroke-linecap="round"/>
+  <path d="M1541.5 42.5L1544.5 39.5" stroke="#C6C8CE" stroke-width="2" stroke-linecap="round"/>
+
+  <rect x="0.5" y="101.5" width="1599" height="798" fill="#080808" stroke="#292929"/>
+
+  <rect x="1" y="114" width="1578" height="71" rx="18" fill="#171717" stroke="#2F2F2F"/>
+  <text x="22" y="150" fill="#FCFCFD" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Welcome, Anurag Vadoliya</text>
+  <text x="303" y="149" fill="#FFBD67" font-family="Arial, Helvetica, sans-serif" font-size="21">👋</text>
+  <text x="326" y="150" fill="#FCFCFD" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">, Analyze revenue and grow profitably.'</text>
+
+  <rect x="190" y="238" width="385" height="118" rx="18" fill="#171717" stroke="#2F2F2F"/>
+  <rect x="190" y="238" width="5" height="118" rx="2.5" fill="#3F82F6"/>
+  <text x="220" y="274" fill="#A4B4CF" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Total Spent</text>
+  <text x="220" y="318" fill="#FCFCFD" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">₹ 1,33,500</text>
+
+  <rect x="602" y="238" width="385" height="118" rx="18" fill="#171717" stroke="#2F2F2F"/>
+  <text x="628" y="274" fill="#A4B4CF" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Top Category</text>
+  <text x="628" y="318" fill="#FCFCFD" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">Bills</text>
+
+  <rect x="1013" y="238" width="355" height="118" rx="18" fill="#171717" stroke="#2F2F2F"/>
+  <text x="1038" y="274" fill="#A4B4CF" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Operating Profit</text>
+  <text x="1038" y="318" fill="#22C55E" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">₹ 2,56,500</text>
+
+  <rect x="178" y="404" width="1204" height="163" rx="18" fill="#171717" stroke="#214A8A"/>
+  <text x="205" y="447" fill="#FCFCFD" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Monthly Cash Flow</text>
+  <text x="205" y="475" fill="#B5C5DF" font-family="Arial, Helvetica, sans-serif" font-size="18">Based on current month activity</text>
+  <text x="205" y="522" fill="#A4B4CF" font-family="Arial, Helvetica, sans-serif" font-size="18">Cash In</text>
+  <text x="602" y="522" fill="#A4B4CF" font-family="Arial, Helvetica, sans-serif" font-size="18">Cash Out</text>
+  <text x="1010" y="522" fill="#A4B4CF" font-family="Arial, Helvetica, sans-serif" font-size="18">Net Cash</text>
+  <text x="205" y="555" fill="#22C55E" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">₹ 50,000</text>
+  <text x="582" y="555" fill="#FF4D4D" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">₹ 1,500</text>
+  <text x="1010" y="555" fill="#22C55E" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">₹ 48,500</text>
+
+  <rect x="190" y="597" width="1178" height="118" rx="18" fill="#171717" stroke="#2F2F2F"/>
+  <text x="215" y="641" fill="#FCFCFD" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Business Health</text>
+  <circle cx="222" cy="660" r="6" fill="#22C55E"/>
+  <text x="238" y="667" fill="#FCFCFD" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Excellent</text>
+  <text x="215" y="690" fill="#A8BAD8" font-family="Arial, Helvetica, sans-serif" font-size="16">Strong profitability and very healthy financial performance.</text>
+
+  <rect x="190" y="742" width="592" height="158" rx="18" fill="#171717" stroke="#2F2F2F"/>
+  <text x="210" y="778" fill="#FCFCFD" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Expense Distribution</text>
+  <text x="210" y="808" fill="#A8BAD8" font-family="Arial, Helvetica, sans-serif" font-size="16">2/1/2026 → 2/4/2026</text>
+  <rect x="612" y="762" width="146" height="38" rx="12" fill="#171717" stroke="#303030"/>
+  <text x="633" y="787" fill="#F7FAFF" font-family="Arial, Helvetica, sans-serif" font-size="15">3 Months</text>
+  <path d="M723 777L729 783L735 777" stroke="#F7FAFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="466" cy="898" r="6" fill="#4B8BFF"/>
+  <text x="479" y="904" fill="#AAB3C3" font-family="Arial, Helvetica, sans-serif" font-size="16">Shopping</text>
+  <circle cx="548" cy="898" r="6" fill="#22C55E"/>
+  <text x="561" y="904" fill="#AAB3C3" font-family="Arial, Helvetica, sans-serif" font-size="16">Bills</text>
+  <circle cx="618" cy="898" r="6" fill="#F9A711"/>
+  <text x="631" y="904" fill="#AAB3C3" font-family="Arial, Helvetica, sans-serif" font-size="16">Transport</text>
+  <circle cx="707" cy="898" r="6" fill="#E24397"/>
+  <text x="720" y="904" fill="#AAB3C3" font-family="Arial, Helvetica, sans-serif" font-size="16">Food</text>
+
+  <rect x="808" y="742" width="560" height="158" rx="18" fill="#171717" stroke="#2F2F2F"/>
+  <text x="828" y="778" fill="#FCFCFD" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Monthly Trend</text>
+  <text x="828" y="808" fill="#A8BAD8" font-family="Arial, Helvetica, sans-serif" font-size="16">1/2/2026 → 2/4/2026</text>
+  <rect x="1174" y="762" width="146" height="38" rx="12" fill="#171717" stroke="#303030"/>
+  <text x="1194" y="787" fill="#F7FAFF" font-family="Arial, Helvetica, sans-serif" font-size="15">Last 3 Months</text>
+  <path d="M1302 777L1308 783L1314 777" stroke="#F7FAFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1198" cy="878" r="6" fill="#4B8BFF"/>
+  <text x="1212" y="884" fill="#D7DFEB" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Monthly Expenses</text>
+</svg>

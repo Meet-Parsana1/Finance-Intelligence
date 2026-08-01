@@ -1,0 +1,102 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pillGlow" x1="650" y1="63" x2="720" y2="63" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D5E2FF"/>
+      <stop offset="1" stop-color="#B9CCFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" rx="4" fill="#EFF2F7"/>
+  <rect x="200" y="0" width="1200" height="74" rx="22" fill="#FBFCFE" stroke="#D8E0EE"/>
+  <rect x="620" y="42" width="440" height="44" rx="22" fill="#FBFCFE" stroke="#D8E0EE"/>
+  <rect x="652" y="49" width="82" height="30" rx="15" fill="url(#pillGlow)"/>
+  <text x="683" y="70" fill="#2F57BE" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Dashboard</text>
+  <text x="770" y="70" fill="#444F63" font-family="Arial, Helvetica, sans-serif" font-size="14">Expenses</text>
+  <text x="884" y="70" fill="#444F63" font-family="Arial, Helvetica, sans-serif" font-size="14">Income</text>
+  <text x="995" y="70" fill="#444F63" font-family="Arial, Helvetica, sans-serif" font-size="14">Logout</text>
+
+  <rect x="200" y="110" width="1200" height="732" rx="26" fill="#FBFCFE" stroke="#D8E0EE"/>
+  <text x="226" y="156" fill="#1C2438" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Smart Insights</text>
+  <text x="226" y="182" fill="#53627C" font-family="Arial, Helvetica, sans-serif" font-size="16">AI-powered analysis of your spending patterns</text>
+  <text x="1268" y="154" fill="#7D8CA5" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2">INSIGHT SCORE</text>
+  <text x="1268" y="192" fill="#182137" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700">9.0 / 10</text>
+
+  <rect x="226" y="214" width="390" height="230" rx="20" fill="#FBFCFE" stroke="#F0B34C" stroke-width="2"/>
+  <rect x="248" y="236" width="40" height="40" rx="14" fill="#FFF2DE"/>
+  <text x="262" y="264" fill="#E89B18" font-family="Arial, Helvetica, sans-serif" font-size="22">⚠</text>
+  <text x="300" y="251" fill="#202A42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Category Concentration</text>
+  <text x="248" y="340" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">Bills contributes 42.3% of your expenses.</text>
+  <rect x="248" y="398" width="66" height="22" rx="11" fill="#FFF1DE"/>
+  <text x="258" y="413" fill="#F59A0A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">warning</text>
+
+  <rect x="636" y="214" width="390" height="230" rx="20" fill="#FBFCFE" stroke="#D8E0EE"/>
+  <rect x="658" y="236" width="40" height="40" rx="14" fill="#FFF2DE"/>
+  <text x="672" y="264" fill="#E89B18" font-family="Arial, Helvetica, sans-serif" font-size="22">⚠</text>
+  <text x="710" y="251" fill="#202A42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">High Expense-to-Income Ratio</text>
+  <text x="658" y="315" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">The employee's total expense is 34.1% of their</text>
+  <text x="658" y="343" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">total income, which may indicate</text>
+  <text x="658" y="371" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">overspending.</text>
+  <rect x="658" y="398" width="66" height="22" rx="11" fill="#FFF1DE"/>
+  <text x="668" y="413" fill="#F59A0A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">warning</text>
+
+  <rect x="1046" y="214" width="390" height="230" rx="20" fill="#FBFCFE" stroke="#D8E0EE"/>
+  <rect x="1068" y="236" width="40" height="40" rx="14" fill="#FFF2DE"/>
+  <text x="1082" y="264" fill="#E89B18" font-family="Arial, Helvetica, sans-serif" font-size="22">⚠</text>
+  <text x="1120" y="251" fill="#202A42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">No Identified Risks</text>
+  <text x="1068" y="315" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">There are currently no identified risks in the</text>
+  <text x="1068" y="343" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">employee's financial situation, but regular</text>
+  <text x="1068" y="371" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">monitoring is recommended.</text>
+  <rect x="1068" y="398" width="66" height="22" rx="11" fill="#FFF1DE"/>
+  <text x="1078" y="413" fill="#F59A0A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">warning</text>
+
+  <rect x="226" y="464" width="390" height="230" rx="20" fill="#FBFCFE" stroke="#D8E0EE"/>
+  <rect x="248" y="486" width="40" height="40" rx="14" fill="#EAF0FF"/>
+  <text x="260" y="514" fill="#4C7DE3" font-family="Arial, Helvetica, sans-serif" font-size="22">📊</text>
+  <text x="300" y="501" fill="#202A42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Expense Trend</text>
+  <text x="248" y="594" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">Expenses are decreasing (-97.3%).</text>
+  <rect x="248" y="648" width="52" height="22" rx="11" fill="#FFF1DE"/>
+  <text x="260" y="663" fill="#F59A0A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">trend</text>
+
+  <rect x="636" y="464" width="390" height="230" rx="20" fill="#FBFCFE" stroke="#D8E0EE"/>
+  <rect x="658" y="486" width="40" height="40" rx="14" fill="#EAF0FF"/>
+  <text x="670" y="514" fill="#4C7DE3" font-family="Arial, Helvetica, sans-serif" font-size="22">📊</text>
+  <text x="710" y="501" fill="#202A42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Future Prediction</text>
+  <text x="658" y="594" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">Next month expense may reach ₹41.</text>
+  <rect x="658" y="648" width="52" height="22" rx="11" fill="#FFF1DE"/>
+  <text x="670" y="663" fill="#F59A0A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">trend</text>
+
+  <rect x="1046" y="464" width="390" height="230" rx="20" fill="#FBFCFE" stroke="#D8E0EE"/>
+  <rect x="1068" y="486" width="40" height="40" rx="14" fill="#EAF0FF"/>
+  <text x="1080" y="514" fill="#4C7DE3" font-family="Arial, Helvetica, sans-serif" font-size="22">📊</text>
+  <text x="1120" y="501" fill="#202A42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Decreasing Savings Rate</text>
+  <text x="1068" y="562" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">The savings rate has decreased by 97.3% over</text>
+  <text x="1068" y="590" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">the past period, indicating a significant change</text>
+  <text x="1068" y="618" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">in spending habits.</text>
+  <rect x="1068" y="648" width="52" height="22" rx="11" fill="#FFF1DE"/>
+  <text x="1080" y="663" fill="#F59A0A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">trend</text>
+
+  <rect x="226" y="714" width="390" height="230" rx="20" fill="#FBFCFE" stroke="#D8E0EE"/>
+  <rect x="248" y="736" width="40" height="40" rx="14" fill="#EAF0FF"/>
+  <text x="260" y="764" fill="#4C7DE3" font-family="Arial, Helvetica, sans-serif" font-size="22">📊</text>
+  <text x="300" y="751" fill="#202A42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Increased Risk of Expense</text>
+  <text x="248" y="824" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">The forecast expense is 40.9% of the current</text>
+  <text x="248" y="852" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">total income, indicating an increased risk of</text>
+  <text x="248" y="880" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">overspending.</text>
+
+  <rect x="636" y="714" width="390" height="230" rx="20" fill="#FBFCFE" stroke="#D8E0EE"/>
+  <rect x="658" y="736" width="40" height="40" rx="14" fill="#F1EAFF"/>
+  <text x="670" y="764" fill="#8C5BEA" font-family="Arial, Helvetica, sans-serif" font-size="22">💡</text>
+  <text x="710" y="751" fill="#202A42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Optimize Bill Management</text>
+  <text x="658" y="824" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">Consider negotiating lower bills with service</text>
+  <text x="658" y="852" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">providers to reduce the 'Bills' category by</text>
+  <text x="658" y="880" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">42.3%.</text>
+
+  <rect x="1046" y="714" width="390" height="230" rx="20" fill="#FBFCFE" stroke="#D8E0EE"/>
+  <rect x="1068" y="736" width="40" height="40" rx="14" fill="#F1EAFF"/>
+  <text x="1080" y="764" fill="#8C5BEA" font-family="Arial, Helvetica, sans-serif" font-size="22">💡</text>
+  <text x="1120" y="751" fill="#202A42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Implement a 50/30/20 Budget</text>
+  <text x="1120" y="775" fill="#202A42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Allocation</text>
+  <text x="1068" y="824" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">Allocate 50% of income towards essential</text>
+  <text x="1068" y="852" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">expenses, 30% towards discretionary</text>
+  <text x="1068" y="880" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">spending, and 20% towards savings and debt</text>
+  <text x="1068" y="908" fill="#556781" font-family="Arial, Helvetica, sans-serif" font-size="16">repayment.</text>
+</svg>
