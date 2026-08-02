@@ -11,9 +11,6 @@ An intelligent full-stack web application that helps users track expenses, recei
 🌐 **Live Landing Page**  
 https://finance-intelligence-xi.vercel.app/
 
-💻 **Live Application**  
-https://meet-parsana1.github.io/Finance-Intelligence-Frontend/
-
 </div>
 
 ---
