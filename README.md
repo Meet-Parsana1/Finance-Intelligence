@@ -138,25 +138,24 @@ https://github.com/Meet-Parsana1/Finance-Intelligence-Frontend
 
 ## Landing Page
 
-(Add Screenshot)
+<img width="1920" height="1080" alt="Landing Page" src="https://github.com/user-attachments/assets/fe51e250-43c8-49fd-9c7e-540679609d62" />
 
 ---
 
 ## Dashboard
-
-(Add Screenshot)
+<img width="1920" height="1080" alt="Student Dashboard" src="https://github.com/user-attachments/assets/ac3a1d6f-95fd-4cc3-a3e6-f8f4cc675794" />
 
 ---
 
 ## Expense Manager
 
-(Add Screenshot)
+<img width="1920" height="1080" alt="Expense Page" src="https://github.com/user-attachments/assets/1c7f9257-1621-478f-9f8d-d065f0ece481" />
 
 ---
 
 ## AI Insights
 
-(Add Screenshot)
+<img width="1920" height="1080" alt="Insights Section" src="https://github.com/user-attachments/assets/157fb19e-99c4-4610-9fc7-d72714dad7a3" />
 
 ---
 
